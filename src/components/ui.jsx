@@ -83,9 +83,9 @@ export function Ring({ value, size = 88, tint = '#c8f04b', track = '#1d2939', ch
   );
 }
 
-export function Stat({ k, v, className }) {
+export function Stat({ k, v, className, style }) {
   return (
-    <div className={cx('stat', className)}>
+    <div className={cx('stat', className)} style={style}>
       <span className="k">{k}</span>
       <span className="v">{v}</span>
     </div>
