@@ -1,0 +1,28 @@
+{
+  "name": "lockin-learning-vault",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "LOCKIN Learning Vault — turn uploaded study material into structured, interactive learning paths.",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.1.0",
+    "@fontsource-variable/space-grotesk": "^5.1.0",
+    "framer-motion": "^11.11.0",
+    "lucide-react": "^0.454.0",
+    "mammoth": "^1.8.0",
+    "pdfjs-dist": "^4.8.69",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0",
+    "vaul": "^0.9.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "LOCKIN Learning Vault",
+  "short_name": "LOCKIN",
+  "description": "Turn your study material into a personalized learning path.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070b12",
+  "theme_color": "#070b12",
+  "icons": [
+    {
+      "src": "/images/icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
