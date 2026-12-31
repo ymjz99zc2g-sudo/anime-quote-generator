@@ -15,7 +15,7 @@ export const QUEST_POOL = [
 export function ensureQuests(data) {
   const today = todayStr();
   if (data.quests && data.quests.date === today) return data;
-  const rng = mulberry32(hashStr(today) + 7);
+  const rng = mulberry32(parseInt(hashStr(today), 36) + 7);
   const pool = [...QUEST_POOL];
   const items = [];
   while (items.length < 3 && pool.length) {
@@ -119,7 +119,7 @@ export function ensureRivals(data) {
 export function driftRivals(data) {
   const today = todayStr();
   if (data.rivalsDrift === today || !data.rivals) return data;
-  const rng = mulberry32(hashStr(today) + 99);
+  const rng = mulberry32(parseInt(hashStr(today), 36) + 99);
   return {
     ...data,
     rivalsDrift: today,

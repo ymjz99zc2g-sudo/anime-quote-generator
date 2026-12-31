@@ -39,7 +39,7 @@ export default function PlanTab() {
               </button>
             ))}
           </div>
-          {selected && <MaterialPlan materialId={selected} embedded />}
+          {selected && <MaterialPlan key={selected} materialId={selected} embedded />}
         </>
       )}
     </Page>
